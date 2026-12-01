@@ -30,7 +30,7 @@ For transfers, stop the previous writer and obtain the named successor's accepta
 Read the selected reference before preparing its calls:
 
 - [iTerm2](references/iterm2.md): background tabs, grouping, Codex identity, and guarded closure.
-- [T3](references/t3.md): native project/worktree binding, queued messages, and verified archiving.
+- [T3](references/t3.md): native project/worktree binding, named sidebar groups, queued messages, and verified archiving.
 
 Before retirement, the delivery owner verifies acceptance, cancellation, or accepted transfer and checks active descendants and unfinished work. Put evidence in `--evidence`. After executing retirement, `complete` requires exact-target closure/archive readback. Session retirement and worktree deletion are separate; dispatcher never deletes worktrees.
 
