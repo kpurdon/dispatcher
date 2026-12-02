@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "dispatcher",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "manage initiative-scoped agent sessions through iterm2 and t3.",
   "author": {
     "name": "Kyle Purdon"
